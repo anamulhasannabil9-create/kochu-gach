@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Favorite Human 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:linear-gradient(180deg,#090914,#17172d,#20173a);
+
+overflow:hidden;
+
+color:white;
+
+}
+
+#bg{
+
+position:fixed;
+
+inset:0;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+.star{
+
+position:absolute;
+
+width:2px;
+
+height:2px;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 2.5s infinite;
+
+}
+
+@keyframes twinkle{
+
+50%{
+opacity:.2;
+}
+
+}
+
+.heart{
+
+position:absolute;
+
+color:#ff7eb6;
+
+font-size:18px;
+
+animation:float 8s linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(100vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+.container{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+
+}
+
+.card{
+
+width:92%;
+
+max-width:760px;
+
+padding:50px;
+
+text-align:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+border-radius:30px;
+
+box-shadow:0 0 35px rgba(0,0,0,.45);
+
+animation:fade .8s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+h1{
+
+font-size:48px;
+
+margin-bottom:18px;
+
+}
+
+.typing{
+
+overflow:hidden;
+
+white-space:nowrap;
+
+width:0;
+
+border-right:2px solid white;
+
+animation:typing 4s steps(40,end) forwards;
+
+}
+
+@keyframes typing{
+
+from{width:0;}
+
+to{width:100%;}
+
+}
+
+.subtitle{
+
+font-size:22px;
+
+color:#ffd6ea;
+
+margin-bottom:25px;
+
+}
+
+p{
+
+font-size:18px;
+
+line-height:2;
+
+}
+
+.nick{
+
+display:inline-block;
+
+margin-top:25px;
+
+padding:12px 25px;
+
+border-radius:50px;
+
+background:rgba(255,126,182,.18);
+
+border:1px solid rgba(255,126,182,.4);
+
+color:#ffd6ea;
+
+font-weight:600;
+
+}
+
+button{
+
+margin-top:35px;
+
+padding:15px 38px;
+
+border:none;
+
+border-radius:40px;
+
+background:#ff4f9a;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+background:#ff2d84;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="bg"></div>
+
+<div class="container">
+
+<div class="card">
+
+<h1 class="typing">
+
+Hey, Kochu Gach! 🌱💖
+
+</h1>
+
+<div class="subtitle">
+
+Welcome, my favorite human ✨
+
+</div>
+
+<p>
+
+This isn't just another webpage.
+
+It's a tiny place
+
+made especially
+
+for someone
+
+who has filled
+
+my life
+
+with countless smiles,
+
+random fights,
+
+unlimited roasting,
+
+and unforgettable memories.
+
+</p>
+
+<div class="nick">
+
+🌱 Kochu Gach • 🚨 Chor 103 • 💛 Bestie Forever
+
+</div>
+
+<br>
+
+<button onclick="go(2)">
+
+Continue →
+
+</button>
+
+</div>
+
+</div>
+<div id="page2" class="page">
+
+<h2>💌 A Little Truth</h2>
+
+<p>
+
+People meet hundreds of people.
+
+But only a few
+
+become unforgettable.
+
+<br><br>
+
+You're one of those rare people.
+
+Not because you're perfect...
+
+But because
+
+you always managed
+
+to make ordinary moments
+
+feel special.
+
+🤍
+
+</p>
+
+<button onclick="go(3)">
+
+Next →
+
+</button>
+
+</div>
+
+<div id="page3" class="page">
+
+<h2>🏆 Friendship Certificate</h2>
+
+<p>
+
+This certificate proudly declares...
+
+<br><br>
+
+🌱 Official Kochu Gach
+
+🚨 Certified Chor 103
+
+😂 Professional Roaster
+
+🍟 Food Stealer
+
+🙄 Drama Specialist
+
+💖 Forever My Favorite Human
+
+<br><br>
+
+Congratulations!
+
+Your position
+
+cannot be replaced.
+
+😌✨
+
+</p>
+
+<button onclick="go(4)">
+
+Continue →
+
+</button>
+
+</div>
+
+<div id="page4" class="page">
+
+<h2>🌸 One Last Thing...</h2>
+
+<p>
+
+Life will change.
+
+People will become busy.
+
+Roads may become different.
+
+<br><br>
+
+But I genuinely hope
+
+our friendship
+
+never becomes
+
+a memory.
+
+Instead...
+
+I hope
+
+it becomes
+
+one of those stories
+
+we'll still laugh about
+
+years later.
+
+💕
+
+<br><br>
+
+May Allah protect you,
+
+keep your smile bright,
+
+grant you success,
+
+good health,
+
+peace,
+
+and endless happiness.
+
+Ameen. 🤲
+
+<br><br>
+
+<b>
+
+Thank you
+
+for being
+
+one of the best people
+
+I've ever met.
+
+💖
+
+</b>
+
+<br><br>
+
+<span style="opacity:.8">
+
+— Your Annoying Best Friend 🌱😂
+
+</span>
+
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function go(page){
+
+document.querySelectorAll(".page").forEach(p=>{
+
+p.style.display="none";
+
+});
+
+document.getElementById("page"+page).style.display="block";
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+}
+
+// Show first page
+
+document.querySelector(".card").innerHTML = `
+<div id="page1" class="page" style="display:block;">
+<h1 class="typing">Hey, Kochu Gach! 🌱💖</h1>
+
+<div class="subtitle">
+Welcome, my favorite human ✨
+</div>
+
+<p>
+This isn't just another webpage.
+
+It's a tiny place
+
+made especially
+
+for someone
+
+who has filled
+
+my life
+
+with countless smiles,
+
+random fights,
+
+unlimited roasting,
+
+and unforgettable memories.
+</p>
+
+<div class="nick">
+
+🌱 Kochu Gach • 🚨 Chor 103 • 💛 Bestie Forever
+
+</div>
+
+<br>
+
+<button onclick="go(2)">
+Continue →
+</button>
+
+</div>
+
+` + document.getElementById("page2").outerHTML
++ document.getElementById("page3").outerHTML
++ document.getElementById("page4").outerHTML;
+
+// Stars
+
+const bg=document.getElementById("bg");
+
+for(let i=0;i<180;i++){
+
+let s=document.createElement("div");
+
+s.className="star";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top=Math.random()*100+"vh";
+
+s.style.animationDelay=Math.random()*2+"s";
+
+bg.appendChild(s);
+
+}
+
+// Floating Hearts
+
+setInterval(()=>{
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML=["💖","💕","💗","💓","🌸"][Math.floor(Math.random()*5)];
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(16+Math.random()*18)+"px";
+
+h.style.animationDuration=(6+Math.random()*5)+"s";
+
+bg.appendChild(h);
+
+setTimeout(()=>h.remove(),11000);
+
+},350);
+
+</script>
+
+</body>
+
+</html>
