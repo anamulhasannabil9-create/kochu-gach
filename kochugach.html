@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Marshia 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:
+linear-gradient(180deg,#09071d,#15143a,#231b4d);
+
+overflow:hidden;
+
+color:white;
+
+}
+
+#bg{
+
+position:fixed;
+
+inset:0;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+.star{
+
+position:absolute;
+
+width:2px;
+height:2px;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 2.8s infinite;
+
+}
+
+@keyframes twinkle{
+
+50%{
+
+opacity:.25;
+
+}
+
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+
+}
+
+.card{
+
+width:95%;
+
+max-width:760px;
+
+padding:45px 30px;
+
+border-radius:28px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.15);
+
+box-shadow:0 15px 50px rgba(0,0,0,.45);
+
+text-align:center;
+
+animation:fade .9s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.badge{
+
+display:inline-block;
+
+padding:10px 18px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.15);
+
+margin-bottom:20px;
+
+font-size:15px;
+
+}
+
+.title{
+
+font-family:'Caveat',cursive;
+
+font-size:72px;
+
+color:#ff9fd4;
+
+text-shadow:0 0 18px rgba(255,120,190,.8);
+
+}
+
+.subtitle{
+
+font-size:22px;
+
+margin-top:8px;
+
+color:#f6dfff;
+
+}
+
+.line{
+
+width:220px;
+
+height:3px;
+
+margin:20px auto;
+
+background:#ff89c4;
+
+border-radius:20px;
+
+}
+
+.message{
+
+font-size:20px;
+
+line-height:2;
+
+margin-top:25px;
+
+}
+
+button{
+
+margin-top:35px;
+
+padding:15px 38px;
+
+border:none;
+
+border-radius:50px;
+
+background:linear-gradient(90deg,#ff6db0,#ff4b92);
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+button:hover{
+
+transform:translateY(-4px) scale(1.05);
+
+}
+
+.glow{
+
+font-size:85px;
+
+margin:30px 0;
+
+animation:beat 1.5s infinite;
+
+filter:drop-shadow(0 0 15px hotpink);
+
+}
+
+@keyframes beat{
+
+50%{
+
+transform:scale(1.15);
+
+}
+
+}
+
+.page{
+
+display:none;
+
+}
+
+.page.active{
+
+display:block;
+
+}
+
+@media(max-width:768px){
+
+.card{
+
+padding:30px 20px;
+
+}
+
+.title{
+
+font-size:50px;
+
+}
+
+.subtitle{
+
+font-size:18px;
+
+}
+
+.message{
+
+font-size:16px;
+
+line-height:1.9;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="bg"></div>
+
+<div class="hero">
+
+<div class="card">
+
+<div id="page1" class="page active">
+
+<div class="badge">
+
+🌸 Friendship Collection
+
+</div>
+
+<h1 class="title">
+
+Hey Marshia 💖
+
+</h1>
+
+<div class="subtitle">
+
+This little place was made with lots of memories...
+
+</div>
+
+<div class="line"></div>
+
+<p class="message">
+
+Out of billions of people...
+
+life somehow
+
+introduced me
+
+to you.
+
+🤍
+
+<br><br>
+
+And honestly...
+
+I'm really grateful
+
+that it did.
+
+<br><br>
+
+Thank you
+
+for every random laugh,
+
+every stupid joke,
+
+every late reply,
+
+every roast,
+
+and every memory
+
+that became
+
+a reason to smile.
+
+🌸
+
+</p>
+
+<div class="glow">
+
+💖
+
+</div>
+
+<button onclick="nextPage()">
+
+Let's Begin →
+
+</button>
+
+</div>
+<div id="page2" class="page">
+
+<div class="badge">
+🌸 Memory Garden
+</div>
+
+<h1 class="title">
+Our Little Story ✨
+</h1>
+
+<div class="subtitle">
+Every friendship begins with a simple "Hi."
+</div>
+
+<div class="line"></div>
+
+<p class="message">
+
+Some friendships
+
+happen by chance.
+
+Some stay
+
+because they're special.
+
+<br><br>
+
+I don't know
+
+how many years
+
+we'll keep talking,
+
+arguing,
+
+laughing,
+
+or making memories...
+
+<br><br>
+
+But I'm really happy
+
+that you're one of
+
+the people
+
+I can always count on.
+
+💖
+
+</p>
+
+<button onclick="nextPage()">
+
+Continue 🌸
+
+</button>
+
+</div>
+
+
+<div id="page3" class="page">
+
+<div class="badge">
+😂 Friendship Quiz
+</div>
+
+<h1 class="title">
+One Question 😌
+</h1>
+
+<div class="subtitle">
+Choose wisely...
+</div>
+
+<div class="line"></div>
+
+<p class="message">
+
+Who's more dramatic?
+
+😂
+
+</p>
+
+<div style="margin-top:35px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;">
+
+<button onclick="quizAnswer()">
+
+Me 😇
+
+</button>
+
+<button onclick="quizAnswer()">
+
+Marshia 😆
+
+</button>
+
+</div>
+
+<p id="quizResult"
+
+style="margin-top:30px;
+font-size:20px;
+color:#FFD9F1;">
+
+</p>
+
+</div>
+
+
+<div id="page4" class="page">
+
+<div class="badge">
+🫙 Memory Jar
+</div>
+
+<h1 class="title">
+Open It 💌
+</h1>
+
+<div class="subtitle">
+Click the jar...
+</div>
+
+<div class="line"></div>
+
+<div id="jar"
+
+style="font-size:90px;
+cursor:pointer;">
+
+🫙
+
+</div>
+
+<p id="memory"
+
+class="message"
+
+style="margin-top:25px;">
+
+Click the jar
+
+to reveal
+
+a random memory.
+
+🤍
+
+</p>
+
+<button onclick="nextPage()">
+
+Next →
+
+</button>
+
+</div>
+
+
+<div id="page5" class="page">
+
+<div class="badge">
+🤲 One Little Dua
+</div>
+
+<h1 class="title">
+For You 🌙
+</h1>
+
+<div class="line"></div>
+
+<p class="message">
+
+May Allah
+
+protect your heart,
+
+keep your smile bright,
+
+grant you success,
+
+fill your life
+
+with barakah,
+
+peace,
+
+and happiness.
+
+Ameen.
+
+🤍
+
+<br><br>
+
+Thank you
+
+for being
+
+one of the best people
+
+I've ever met.
+
+💖
+
+</p>
+
+<div class="glow">
+
+🌸
+
+</div>
+
+<h3>
+
+Forever Friends.
+
+😊
+
+</h3>
+
+</div>
+
+</div>
+
+<script>
+
+let current=1;
+
+function nextPage(){
+
+document.getElementById("page"+current).classList.remove("active");
+
+current++;
+
+if(current>5)return;
+
+document.getElementById("page"+current).classList.add("active");
+
+}
+
+function quizAnswer(){
+
+document.getElementById("quizResult").innerHTML=
+
+"😂 Wrong! The correct answer is... BOTH OF US!";
+
+setTimeout(nextPage,1800);
+
+}
+
+const notes=[
+
+"💌 Thanks for every random conversation.",
+
+"🌸 You're genuinely one of my favorite people.",
+
+"😂 Life would be much more boring without you.",
+
+"🤍 Never lose your beautiful smile.",
+
+"✨ May we keep making memories for years."
+
+];
+
+document.getElementById("jar").onclick=function(){
+
+document.getElementById("memory").innerHTML=
+
+notes[Math.floor(Math.random()*notes.length)];
+
+};
+
+// Background Stars
+
+const bg=document.getElementById("bg");
+
+for(let i=0;i<180;i++){
+
+let s=document.createElement("div");
+
+s.className="star";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top=Math.random()*100+"vh";
+
+s.style.animationDelay=Math.random()*2+"s";
+
+bg.appendChild(s);
+
+}
+
+</script>
+
+</body>
+
+</html>
