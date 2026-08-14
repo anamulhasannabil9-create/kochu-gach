@@ -1,0 +1,2010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#12050c">
+
+<title>For My Best FD — 6 Years 🤍</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+:root{
+    --pink:#ff7fa8;
+    --light-pink:#ffd5e2;
+    --rose:#d94b78;
+    --white:#fff;
+    --soft:rgba(255,255,255,.72);
+    --muted:rgba(255,255,255,.48);
+    --glass:rgba(255,255,255,.055);
+    --border:rgba(255,255,255,.12);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#12050c;
+    color:white;
+    font-family:'DM Sans',sans-serif;
+    overflow-x:hidden;
+}
+
+/* =========================================================
+   GLOBAL BACKGROUND
+========================================================= */
+
+.background{
+    position:fixed;
+    inset:0;
+    z-index:-20;
+    overflow:hidden;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255,74,137,.18), transparent 32%),
+        radial-gradient(circle at 85% 15%, rgba(255,164,193,.12), transparent 28%),
+        radial-gradient(circle at 50% 90%, rgba(167,38,83,.20), transparent 35%),
+        linear-gradient(135deg,#12050c,#210914 45%,#0e0409);
+}
+
+.orb{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(80px);
+    opacity:.3;
+    animation:orbMove 15s ease-in-out infinite alternate;
+}
+
+.orb.one{
+    width:350px;
+    height:350px;
+    background:#ff4f91;
+    left:-150px;
+    top:10%;
+}
+
+.orb.two{
+    width:300px;
+    height:300px;
+    background:#a92c5a;
+    right:-100px;
+    bottom:10%;
+    animation-delay:-5s;
+}
+
+.orb.three{
+    width:220px;
+    height:220px;
+    background:#ffb1ca;
+    left:45%;
+    top:45%;
+    opacity:.13;
+    animation-delay:-9s;
+}
+
+@keyframes orbMove{
+    from{transform:translate(0,0) scale(1)}
+    to{transform:translate(100px,-60px) scale(1.25)}
+}
+
+#particles{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:-10;
+}
+
+.particle{
+    position:absolute;
+    width:3px;
+    height:3px;
+    border-radius:50%;
+    background:rgba(255,210,225,.8);
+    box-shadow:0 0 10px rgba(255,130,170,.7);
+    animation:floatParticle linear infinite;
+}
+
+@keyframes floatParticle{
+    from{
+        transform:translateY(110vh) scale(.3);
+        opacity:0;
+    }
+    10%{opacity:.7}
+    90%{opacity:.7}
+    to{
+        transform:translateY(-10vh) scale(1);
+        opacity:0;
+    }
+}
+
+/* =========================================================
+   HEARTS
+========================================================= */
+
+#hearts{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:-5;
+    overflow:hidden;
+}
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    color:rgba(255,145,180,.55);
+    font-size:18px;
+    animation:heartFloat linear forwards;
+    filter:drop-shadow(0 0 8px rgba(255,92,145,.4));
+}
+
+@keyframes heartFloat{
+    0%{
+        transform:translateY(0) rotate(0deg) scale(.6);
+        opacity:0;
+    }
+    10%{opacity:.7}
+    50%{
+        transform:translateY(-50vh) translateX(30px) rotate(15deg) scale(1);
+    }
+    100%{
+        transform:translateY(-115vh) translateX(-40px) rotate(-15deg) scale(.8);
+        opacity:0;
+    }
+}
+
+/* =========================================================
+   CURSOR GLOW
+========================================================= */
+
+.cursor-glow{
+    position:fixed;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:radial-gradient(
+        circle,
+        rgba(255,105,155,.12),
+        transparent 70%
+    );
+    pointer-events:none;
+    transform:translate(-50%,-50%);
+    z-index:-2;
+}
+
+/* =========================================================
+   LOCK SCREEN
+========================================================= */
+
+#lockScreen{
+    position:fixed;
+    inset:0;
+    z-index:9999;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+    background:
+        radial-gradient(circle at 50% 45%,rgba(255,84,145,.18),transparent 38%),
+        #10040a;
+    transition:1.3s ease;
+}
+
+.lock-box{
+    width:min(500px,100%);
+    text-align:center;
+    padding:55px 35px;
+    border:1px solid rgba(255,255,255,.13);
+    border-radius:28px;
+    background:rgba(255,255,255,.045);
+    backdrop-filter:blur(20px);
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.45),
+        inset 0 0 50px rgba(255,130,170,.025);
+}
+
+.lock-heart{
+    font-size:48px;
+    margin-bottom:25px;
+    animation:heartbeat 2s infinite;
+}
+
+@keyframes heartbeat{
+    0%,100%{transform:scale(1)}
+    14%{transform:scale(1.12)}
+    28%{transform:scale(1)}
+    42%{transform:scale(1.08)}
+}
+
+.lock-small{
+    font-size:10px;
+    letter-spacing:5px;
+    color:var(--muted);
+    text-transform:uppercase;
+    margin-bottom:16px;
+}
+
+.lock-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:48px;
+    font-weight:500;
+    margin-bottom:12px;
+}
+
+.lock-sub{
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.8;
+    margin-bottom:28px;
+}
+
+.lock-input{
+    width:100%;
+    padding:16px 18px;
+    border-radius:50px;
+    border:1px solid rgba(255,255,255,.16);
+    outline:none;
+    background:rgba(0,0,0,.18);
+    color:#fff;
+    text-align:center;
+    font-family:inherit;
+    font-size:14px;
+    transition:.3s;
+}
+
+.lock-input::placeholder{
+    color:rgba(255,255,255,.35);
+}
+
+.lock-input:focus{
+    border-color:rgba(255,140,175,.65);
+    box-shadow:0 0 25px rgba(255,90,145,.12);
+}
+
+.unlock-btn{
+    margin-top:15px;
+    width:100%;
+    padding:16px;
+    border:0;
+    border-radius:50px;
+    cursor:pointer;
+    color:#270814;
+    background:linear-gradient(135deg,#ffd8e4,#ff86ad);
+    font-weight:600;
+    font-family:inherit;
+    transition:.35s;
+}
+
+.unlock-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 12px 35px rgba(255,89,143,.25);
+}
+
+.lock-hint{
+    margin-top:18px;
+    font-size:11px;
+    color:rgba(255,255,255,.28);
+}
+
+.lock-error{
+    height:20px;
+    margin-top:15px;
+    font-size:12px;
+    color:#ff9ebc;
+}
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+#main{
+    opacity:0;
+    visibility:hidden;
+    transition:1.2s ease;
+}
+
+#main.show{
+    opacity:1;
+    visibility:visible;
+}
+
+section{
+    min-height:100vh;
+    padding:120px 7vw;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:100%;
+    max-width:1050px;
+}
+
+.kicker{
+    color:rgba(255,190,210,.58);
+    font-size:10px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    margin-bottom:22px;
+}
+
+.title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(50px,8vw,105px);
+    line-height:.94;
+    font-weight:500;
+    letter-spacing:-2px;
+    margin-bottom:32px;
+}
+
+.text{
+    max-width:720px;
+    color:var(--soft);
+    font-size:15px;
+    line-height:2;
+}
+
+.center{
+    text-align:center;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero{
+    text-align:center;
+    position:relative;
+}
+
+.hero-date{
+    font-size:11px;
+    letter-spacing:7px;
+    color:rgba(255,220,230,.52);
+    margin-bottom:35px;
+}
+
+.hero-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(85px,16vw,190px);
+    line-height:.75;
+    font-weight:500;
+    letter-spacing:-7px;
+    background:linear-gradient(
+        180deg,
+        #fff,
+        #ffd2df 50%,
+        #ff7da6
+    );
+    -webkit-background-clip:text;
+    color:transparent;
+    text-shadow:0 0 50px rgba(255,100,150,.08);
+}
+
+.hero-six{
+    font-size:13px;
+    letter-spacing:8px;
+    color:rgba(255,255,255,.55);
+    margin-top:38px;
+}
+
+.hero-sub{
+    margin-top:14px;
+    color:rgba(255,255,255,.38);
+    font-size:12px;
+    letter-spacing:2px;
+}
+
+.scroll-indicator{
+    position:absolute;
+    bottom:35px;
+    left:50%;
+    transform:translateX(-50%);
+    color:rgba(255,255,255,.35);
+    font-size:9px;
+    letter-spacing:4px;
+}
+
+.scroll-line{
+    width:1px;
+    height:45px;
+    background:linear-gradient(#ffadc5,transparent);
+    margin:14px auto 0;
+    animation:scrollLine 2s infinite;
+}
+
+@keyframes scrollLine{
+    0%,100%{opacity:.25;transform:scaleY(.6);transform-origin:top}
+    50%{opacity:1;transform:scaleY(1);transform-origin:top}
+}
+
+/* =========================================================
+   BEGINNING CARD
+========================================================= */
+
+.story-card{
+    margin-top:55px;
+    padding:50px;
+    border:1px solid var(--border);
+    border-radius:28px;
+    background:rgba(255,255,255,.035);
+    backdrop-filter:blur(15px);
+    position:relative;
+    overflow:hidden;
+}
+
+.story-card::before{
+    content:"";
+    position:absolute;
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    background:rgba(255,100,150,.08);
+    filter:blur(50px);
+    top:-100px;
+    right:-50px;
+}
+
+.quote{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(27px,4vw,43px);
+    line-height:1.45;
+    color:rgba(255,255,255,.8);
+}
+
+.pink{
+    color:#ff9fbb;
+}
+
+/* =========================================================
+   MEMORY CARDS
+========================================================= */
+
+.memory-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+    margin-top:55px;
+}
+
+.memory{
+    min-height:190px;
+    padding:32px;
+    border-radius:24px;
+    border:1px solid rgba(255,255,255,.09);
+    background:rgba(255,255,255,.035);
+    transition:.5s;
+    position:relative;
+    overflow:hidden;
+}
+
+.memory:hover{
+    transform:translateY(-7px);
+    background:rgba(255,255,255,.065);
+    border-color:rgba(255,150,180,.25);
+}
+
+.memory-icon{
+    font-size:25px;
+    margin-bottom:20px;
+}
+
+.memory h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:29px;
+    font-weight:500;
+    margin-bottom:10px;
+}
+
+.memory p{
+    font-size:13px;
+    line-height:1.8;
+    color:rgba(255,255,255,.5);
+}
+
+/* =========================================================
+   NICKNAMES
+========================================================= */
+
+.nickname-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin-top:55px;
+}
+
+.nickname{
+    min-height:150px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    border-radius:22px;
+    border:1px solid rgba(255,255,255,.09);
+    background:rgba(255,255,255,.035);
+    cursor:pointer;
+    transition:.45s;
+}
+
+.nickname:hover{
+    transform:translateY(-8px) scale(1.02);
+    background:rgba(255,110,155,.08);
+    box-shadow:0 20px 60px rgba(255,80,140,.08);
+}
+
+.nickname span{
+    font-family:'Cormorant Garamond',serif;
+    font-size:28px;
+}
+
+/* =========================================================
+   NICKNAME MODAL
+========================================================= */
+
+#modal{
+    position:fixed;
+    inset:0;
+    z-index:5000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:25px;
+    background:rgba(10,2,7,.78);
+    backdrop-filter:blur(12px);
+    opacity:0;
+    visibility:hidden;
+    transition:.4s;
+}
+
+#modal.show{
+    opacity:1;
+    visibility:visible;
+}
+
+.modal-box{
+    width:min(500px,100%);
+    padding:45px 30px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,.13);
+    border-radius:26px;
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.09),
+        rgba(255,255,255,.035)
+    );
+    transform:translateY(25px) scale(.96);
+    transition:.4s;
+}
+
+#modal.show .modal-box{
+    transform:translateY(0) scale(1);
+}
+
+.modal-emoji{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.modal-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:45px;
+    margin-bottom:12px;
+}
+
+.modal-text{
+    color:rgba(255,255,255,.6);
+    font-size:13px;
+    line-height:1.9;
+}
+
+.close-modal{
+    margin-top:25px;
+    padding:12px 28px;
+    border:1px solid rgba(255,255,255,.15);
+    background:transparent;
+    color:white;
+    border-radius:50px;
+    cursor:pointer;
+}
+
+/* =========================================================
+   WISHES
+========================================================= */
+
+.wishes{
+    margin-top:55px;
+    display:grid;
+    gap:17px;
+}
+
+.wish{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+    padding:27px;
+    border-radius:20px;
+    background:rgba(255,255,255,.035);
+    border:1px solid rgba(255,255,255,.07);
+}
+
+.wish-heart{
+    color:#ff8dad;
+    font-size:18px;
+}
+
+.wish p{
+    font-family:'Cormorant Garamond',serif;
+    font-size:26px;
+    line-height:1.45;
+    color:rgba(255,255,255,.76);
+}
+
+/* =========================================================
+   CUSTOM MESSAGE
+========================================================= */
+
+.message-card{
+    margin-top:50px;
+    padding:55px;
+    border-radius:28px;
+    border:1px solid rgba(255,255,255,.1);
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,120,160,.065),
+            rgba(255,255,255,.025)
+        );
+}
+
+.message-card p{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(22px,3vw,29px);
+    line-height:1.75;
+    color:rgba(255,255,255,.76);
+}
+
+.message-card strong{
+    color:#ffb1c6;
+    font-weight:500;
+}
+
+.signature{
+    margin-top:35px;
+    color:#ffadc4;
+    font-family:'Cormorant Garamond',serif;
+    font-size:26px;
+}
+
+/* =========================================================
+   SURPRISE
+========================================================= */
+
+.surprise-section{
+    text-align:center;
+}
+
+.surprise-btn{
+    margin-top:40px;
+    padding:18px 38px;
+    border-radius:50px;
+    border:1px solid rgba(255,190,210,.35);
+    background:linear-gradient(
+        135deg,
+        rgba(255,255,255,.09),
+        rgba(255,105,150,.12)
+    );
+    color:#fff;
+    font-family:inherit;
+    font-size:12px;
+    letter-spacing:2px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.surprise-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 50px rgba(255,70,135,.15);
+}
+
+/* =========================================================
+   FINAL OVERLAY
+========================================================= */
+
+#finalReveal{
+    position:fixed;
+    inset:0;
+    z-index:8000;
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255,70,130,.20),
+            transparent 42%
+        ),
+        #13040b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    opacity:0;
+    visibility:hidden;
+    transition:1.5s ease;
+    overflow:hidden;
+}
+
+#finalReveal.show{
+    opacity:1;
+    visibility:visible;
+}
+
+.final-content{
+    position:relative;
+    z-index:3;
+}
+
+.final-small{
+    font-size:10px;
+    letter-spacing:6px;
+    color:rgba(255,255,255,.4);
+    margin-bottom:30px;
+    opacity:0;
+    transform:translateY(15px);
+}
+
+.final-mn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:18px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(85px,18vw,190px);
+    font-weight:500;
+    line-height:1;
+}
+
+.letter{
+    opacity:0;
+    transform:translateY(30px) scale(.8);
+    color:#fff;
+    text-shadow:
+        0 0 20px rgba(255,150,185,.25),
+        0 0 70px rgba(255,80,140,.15);
+}
+
+.plus{
+    opacity:0;
+    transform:scale(.5);
+    color:#ff9eba;
+    font-size:.5em;
+}
+
+.final-sub{
+    margin-top:35px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:28px;
+    color:rgba(255,255,255,.72);
+    opacity:0;
+    transform:translateY(15px);
+}
+
+.final-line{
+    margin:20px auto;
+    width:0;
+    height:1px;
+    background:linear-gradient(90deg,transparent,#ffabc3,transparent);
+}
+
+.final-note{
+    color:rgba(255,255,255,.4);
+    font-size:12px;
+    letter-spacing:2px;
+    opacity:0;
+}
+
+#finalReveal.animate .final-small{
+    animation:revealUp 1s .7s forwards;
+}
+
+#finalReveal.animate .letter.m{
+    animation:letterIn 1.5s 1.2s forwards;
+}
+
+#finalReveal.animate .plus{
+    animation:plusIn 1s 2.2s forwards;
+}
+
+#finalReveal.animate .letter.n{
+    animation:letterIn 1.5s 2.7s forwards;
+}
+
+#finalReveal.animate .final-sub{
+    animation:revealUp 1s 4s forwards;
+}
+
+#finalReveal.animate .final-line{
+    animation:lineGrow 1.2s 4.6s forwards;
+}
+
+#finalReveal.animate .final-note{
+    animation:revealUp 1s 5.2s forwards;
+}
+
+@keyframes letterIn{
+    0%{
+        opacity:0;
+        transform:translateY(30px) scale(.8);
+        filter:blur(12px);
+    }
+    60%{
+        opacity:1;
+        filter:blur(0);
+    }
+    100%{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+@keyframes plusIn{
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes revealUp{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes lineGrow{
+    to{width:180px}
+}
+
+/* =========================================================
+   FINAL FLOATING HEARTS
+========================================================= */
+
+.final-heart{
+    position:absolute;
+    color:#ff88ad;
+    opacity:0;
+    animation:finalHeart 8s linear infinite;
+}
+
+@keyframes finalHeart{
+    0%{
+        transform:translateY(110vh) rotate(0);
+        opacity:0;
+    }
+    15%{opacity:.5}
+    80%{opacity:.4}
+    100%{
+        transform:translateY(-20vh) rotate(180deg);
+        opacity:0;
+    }
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer{
+    min-height:45vh;
+    text-align:center;
+    padding-bottom:80px;
+}
+
+.footer-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.footer p{
+    color:rgba(255,255,255,.38);
+    font-size:12px;
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:700px){
+
+    section{
+        padding:100px 24px;
+    }
+
+    .lock-box{
+        padding:45px 25px;
+    }
+
+    .lock-title{
+        font-size:40px;
+    }
+
+    .hero-title{
+        font-size:100px;
+        letter-spacing:-5px;
+    }
+
+    .hero-date{
+        letter-spacing:4px;
+        font-size:9px;
+    }
+
+    .memory-grid{
+        grid-template-columns:1fr;
+    }
+
+    .nickname-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .nickname{
+        min-height:125px;
+    }
+
+    .nickname span{
+        font-size:23px;
+    }
+
+    .story-card{
+        padding:30px;
+    }
+
+    .message-card{
+        padding:32px 24px;
+    }
+
+    .message-card p{
+        font-size:22px;
+        line-height:1.8;
+    }
+
+    .final-mn{
+        gap:8px;
+    }
+
+    .final-sub{
+        font-size:23px;
+        padding:0 20px;
+    }
+
+    .wish p{
+        font-size:23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================================================
+     BACKGROUND
+========================================================= -->
+
+<div class="background">
+    <div class="orb one"></div>
+    <div class="orb two"></div>
+    <div class="orb three"></div>
+</div>
+
+<div id="particles"></div>
+<div id="hearts"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+
+<!-- =========================================================
+     LOCK SCREEN
+========================================================= -->
+
+<div id="lockScreen">
+
+    <div class="lock-box">
+
+        <div class="lock-heart">♡</div>
+
+        <div class="lock-small">
+            A LITTLE SECRET
+        </div>
+
+        <div class="lock-title">
+            For My Best FD
+        </div>
+
+        <div class="lock-sub">
+            This little website is only for one person.
+            <br>
+            So... let's see if you can unlock it. 👀
+        </div>
+
+        <input
+            id="secretInput"
+            class="lock-input"
+            type="text"
+            autocomplete="off"
+            placeholder="Enter the secret..."
+        >
+
+        <button class="unlock-btn" onclick="unlock()">
+            OPEN MY SURPRISE 🤍
+        </button>
+
+        <div class="lock-error" id="lockError"></div>
+
+        <div class="lock-hint">
+            Hint: You already know both secrets. 😉
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     MAIN WEBSITE
+========================================================= -->
+
+<main id="main">
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <div class="hero-date">
+                15 . 08 . 2020 — 15 . 08 . 2026
+            </div>
+
+            <div class="hero-title">
+                6
+            </div>
+
+            <div class="hero-six">
+                YEARS OF FRIENDSHIP
+            </div>
+
+            <div class="hero-sub">
+                one friendship · countless memories · one very special person
+            </div>
+
+        </div>
+
+        <div class="scroll-indicator">
+            SCROLL
+            <div class="scroll-line"></div>
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         START
+    ====================================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="kicker">
+                WHERE IT ALL STARTED
+            </div>
+
+            <div class="title">
+                Amader story ta<br>
+                ektu different. 😂
+            </div>
+
+            <p class="text">
+                15 August 2020.
+                Ekta normal din chilo.
+                Tokhon keu janto na je ekta jhogra diye shuru howa
+                ekta porichoy ekdin 6 bochor complete korbe.
+            </p>
+
+            <div class="story-card">
+
+                <div class="quote">
+                    “Amader friendship ta
+                    <span class="pink">friendship diye start hoy nai...</span>
+                    jhograr maddhome start hoisilo.” 😂
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SIX YEARS
+    ====================================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="kicker">
+                SIX YEARS LATER
+            </div>
+
+            <div class="title">
+                6 years.<br>
+                No perfect timeline.
+            </div>
+
+            <p class="text">
+                Amader kon year e ki hoisilo shob exact mone nai.
+                😂
+                <br><br>
+                But honestly, maybe friendship-er shobcheye
+                beautiful part hocche eta je shob kichur date mone
+                na thakleo kichu manushke mon mone rakhe.
+            </p>
+
+            <div class="memory-grid">
+
+                <div class="memory">
+                    <div class="memory-icon">😂</div>
+                    <h3>Random Talks</h3>
+                    <p>
+                        Kono topic nai, kono reason nai...
+                        tao kotha somehow shesh hoy na.
+                    </p>
+                </div>
+
+                <div class="memory">
+                    <div class="memory-icon">🤍</div>
+                    <h3>Support</h3>
+                    <p>
+                        Kichu manush life e ashe,
+                        ar quietly ekta important jayga niye ney.
+                    </p>
+                </div>
+
+                <div class="memory">
+                    <div class="memory-icon">🌙</div>
+                    <h3>Countless Memories</h3>
+                    <p>
+                        Shob memory-r picture nai,
+                        shob memory-r date-o nai.
+                        But memory gula ache.
+                    </p>
+                </div>
+
+                <div class="memory">
+                    <div class="memory-icon">✨</div>
+                    <h3>Still Special</h3>
+                    <p>
+                        6 bochor poreo ekjon manushke
+                        “Best FD” bola jay—eta kom kichu na.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         NO PHOTO
+    ====================================================== -->
+
+    <section>
+
+        <div class="container center">
+
+            <div class="kicker">
+                ONE FUNNY THING
+            </div>
+
+            <div class="title">
+                6 bochorer<br>
+                ekta problem. 😂
+            </div>
+
+            <p class="text" style="margin:auto;">
+                Eto bochorer friendship...
+                eto kotha...
+                eto memory...
+                <br><br>
+                <span class="pink">
+                    but amader ekta proper picture o nai! 😂
+                </span>
+            </p>
+
+            <div class="story-card">
+
+                <div class="quote">
+                    “Picture nai,
+                    but memory er komti o nai.” 🤍
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         NICKNAMES
+    ====================================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="kicker">
+                ONE PERSON · MANY NAMES
+            </div>
+
+            <div class="title">
+                Tor naam koyta<br>
+                actually? 😂
+            </div>
+
+            <p class="text">
+                6 bochore ekjon manusher eto gula naam kivabe hoy
+                seta niye ekhono research choltesey.
+            </p>
+
+            <div class="nickname-grid">
+
+                <div
+                    class="nickname"
+                    onclick="openNickname('Chor 103','🥷','Ei naam ta kothay theke ashchilo seta niye ajkeo proper investigation shesh hoy nai. 😂')"
+                >
+                    <span>Chor 103 🥷</span>
+                </div>
+
+                <div
+                    class="nickname"
+                    onclick="openNickname('Billi','🐱','Meow meow kore shob kichu manage kore fela jay naki? 😂')"
+                >
+                    <span>Billi 🐱</span>
+                </div>
+
+                <div
+                    class="nickname"
+                    onclick="openNickname('Kochu Gach','🌿','No explanation needed. Ei naam ta nijer moddhei ekta complete story. 😂')"
+                >
+                    <span>Kochu Gach 🌿</span>
+                </div>
+
+                <div
+                    class="nickname"
+                    onclick="openNickname('Vulakkor','😂','Date mone thake na, kotha mone thake na... but somehow Best FD-ke bhule nai. 🤍')"
+                >
+                    <span>Vulakkor 😂</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         FUNNY FRIENDSHIP
+    ====================================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="kicker">
+                OFFICIAL FRIENDSHIP REPORT
+            </div>
+
+            <div class="title">
+                Some important<br>
+                findings. 😂
+            </div>
+
+            <div class="memory-grid">
+
+                <div class="memory">
+                    <div class="memory-icon">🐱</div>
+                    <h3>Billi detected.</h3>
+                    <p>
+                        Occasionally cute.
+                        Occasionally annoying.
+                        Mostly both at the same time. 😂
+                    </p>
+                </div>
+
+                <div class="memory">
+                    <div class="memory-icon">🌿</div>
+                    <h3>Kochu Gach confirmed.</h3>
+                    <p>
+                        Scientists are still trying to understand
+                        the origin of this nickname.
+                    </p>
+                </div>
+
+                <div class="memory">
+                    <div class="memory-icon">😂</div>
+                    <h3>Vulakkor level: HIGH</h3>
+                    <p>
+                        Memory storage occasionally unavailable.
+                        Please try again later.
+                    </p>
+                </div>
+
+                <div class="memory">
+                    <div class="memory-icon">🤍</div>
+                    <h3>Best FD: VERIFIED</h3>
+                    <p>
+                        After 6 years of testing,
+                        the position is still yours.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         WISHES
+    ====================================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="kicker">
+                FROM MY HEART
+            </div>
+
+            <div class="title">
+                A few wishes<br>
+                for you. 🤍
+            </div>
+
+            <div class="wishes">
+
+                <div class="wish">
+                    <div class="wish-heart">♡</div>
+                    <p>
+                        Tor life e jeno shobshomoy shanti thake.
+                    </p>
+                </div>
+
+                <div class="wish">
+                    <div class="wish-heart">♡</div>
+                    <p>
+                        Tor shob shopno ekdin ekta ekta kore
+                        reality hok.
+                    </p>
+                </div>
+
+                <div class="wish">
+                    <div class="wish-heart">♡</div>
+                    <p>
+                        Joto tough day ashuk,
+                        tar cheye onek beshi beautiful day
+                        tor jonno opekkha koruk.
+                    </p>
+                </div>
+
+                <div class="wish">
+                    <div class="wish-heart">♡</div>
+                    <p>
+                        Allah jeno toke shobshomoy happy rakhen
+                        ar tor mukher oi hashi ta kokhono hariye na jay.
+                    </p>
+                </div>
+
+                <div class="wish">
+                    <div class="wish-heart">♡</div>
+                    <p>
+                        Tui joto bhalo kichu deserve koris,
+                        Allah jeno tar cheyeo beshi bhalo kichu
+                        tor life e den.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CUSTOM MESSAGE
+    ====================================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="kicker">
+                FROM NABIL TO MARSHIA
+            </div>
+
+            <div class="title">
+                Hi, my dear<br>
+                Best FD. 🤍
+            </div>
+
+            <div class="message-card">
+
+                <p>
+
+                    Hi my dear Best FD,
+                    <strong>my cute Billi 🐱❤️</strong>
+
+                    <br><br>
+
+                    Dekhte dekhte amader 6 year complete hoye gelo!
+                    Honestly bolte gele, ei 6 bochor kivabe kete gelo
+                    ami nijeo bujhte pari nai. 😂
+
+                    <br><br>
+
+                    Tore kivabe thanks dibo, honestly janina.
+                    Ami asolei onek lucky je tor moto ekta Best FD
+                    amar life e paisi.
+
+                    <br><br>
+
+                    Tui emon ekjon manush,
+                    je amar life er emon onek shomoy amar pashe chilis
+                    jokhon amar pashe bolar moto temon keu chilo na.
+
+                    <br><br>
+
+                    Amar kharap shomoy hok,
+                    mon kharap hok,
+                    ba ami nijeke niye confused thaki—
+                    tor support amar jonno onek kichu chilo.
+
+                    <br><br>
+
+                    Ajke ami nijeke joto tuku strong korte perechi,
+                    joto tuku nijer life e shamne aste perechi,
+                    tar moddhe tor support-er ekta onek boro contribution ache.
+
+                    <br><br>
+
+                    Asol-e ami Allah-r kache shukria adai kori
+                    je Allah amader dujonke porichoy koriye dise,
+                    ar tor moto ekjonke amar Best FD banaise. 🤍
+
+                    <br><br>
+
+                    Amar ekta wish shobshomoy thakbe—
+                    <strong>amader ei friendship jeno kokhono hariye na jay.</strong>
+
+                    Joto din jak,
+                    life joto change hok,
+                    amader ei bond ta jeno emni special thake.
+
+                    <br><br>
+
+                    Ar tor jonno amar wish?
+
+                    <br><br>
+
+                    <strong>
+                    Allah jeno tor prottekta shopno puron koren.
+                    Tor life e jeno onek shanti, happiness ar success thake.
+                    Tor mukhe jeno shobshomoy hashi thake.
+                    </strong>
+
+                    <br><br>
+
+                    Tui joto bhalo kichu deserve koris,
+                    Allah jeno tar cheyeo beshi bhalo kichu
+                    tor life e den.
+
+                    <br><br>
+
+                    Once again,
+                    <strong>thank you for making me your Best FD. 🥹❤️</strong>
+
+                    <br><br>
+
+                    Ar haan,
+                    amader friendship-er shurute jemon eto hashi,
+                    paglamo ar random kotha chilo—
+                    ami chai samner din gula teo
+                    amader emon onek notun memory hok.
+
+                    <br><br>
+
+                    <strong>
+                    6 years complete, my Billi. 🐱
+                    </strong>
+
+                    <br>
+
+                    Aro onek bochor-er golpo baki...
+                    In Sha Allah. 🤍
+
+                </p>
+
+                <div class="signature">
+                    — Your Best FD, Nabil (Chor 103 😂)
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SURPRISE BUTTON
+    ====================================================== -->
+
+    <section class="surprise-section">
+
+        <div class="container">
+
+            <div class="kicker">
+                BEFORE YOU LEAVE
+            </div>
+
+            <div class="title">
+                I saved one<br>
+                last thing for you.
+            </div>
+
+            <p class="text" style="margin:auto;">
+                Eta khub choto ekta surprise.
+                But maybe eta dekhe ekto smile korbi. 🤍
+            </p>
+
+            <button
+                class="surprise-btn"
+                onclick="openFinal()"
+            >
+                ONE LAST SURPRISE ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <section class="footer">
+
+        <div class="container">
+
+            <div class="footer-title">
+                Still my Best FD. 🤍
+            </div>
+
+            <p>
+                15.08.2020 → 15.08.2026
+                <br><br>
+                6 years complete · 7th year begins
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =========================================================
+     NICKNAME MODAL
+========================================================= -->
+
+<div id="modal">
+
+    <div class="modal-box">
+
+        <div class="modal-emoji" id="modalEmoji">
+            😂
+        </div>
+
+        <div class="modal-title" id="modalTitle">
+            Vulakkor
+        </div>
+
+        <div class="modal-text" id="modalText">
+            ...
+        </div>
+
+        <button class="close-modal" onclick="closeModal()">
+            Okay 😂
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     FINAL REVEAL
+========================================================= -->
+
+<div id="finalReveal">
+
+    <div class="final-content">
+
+        <div class="final-small">
+            SIX YEARS COMPLETE
+        </div>
+
+        <div class="final-mn">
+
+            <span class="letter m">
+                M
+            </span>
+
+            <span class="plus">
+                +
+            </span>
+
+            <span class="letter n">
+                N
+            </span>
+
+        </div>
+
+        <div class="final-sub">
+            6 years of friendship & countless memories 🤍
+        </div>
+
+        <div class="final-line"></div>
+
+        <div class="final-note">
+            And the story continues...
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* =========================================================
+   LOCK
+========================================================= */
+
+function unlock(){
+
+    const input =
+        document.getElementById("secretInput").value
+        .trim()
+        .toLowerCase();
+
+    const error =
+        document.getElementById("lockError");
+
+    /*
+       Two possible secrets:
+
+       1. 15 August
+       2. Chor 63
+
+       Year is NOT required.
+    */
+
+    const validSecrets = [
+        "15 august",
+        "15 august 2020",
+        "15/08",
+        "15-08",
+        "15.08",
+        "chor 63",
+        "chor63",
+        "chor 63 😂"
+    ];
+
+    if(validSecrets.includes(input)){
+
+        const lock =
+            document.getElementById("lockScreen");
+
+        lock.style.opacity="0";
+
+        setTimeout(()=>{
+
+            lock.style.display="none";
+
+            document
+                .getElementById("main")
+                .classList.add("show");
+
+            startHearts();
+
+        },1200);
+
+    }else{
+
+        const messages = [
+
+            "Hmm... Billi, eto taratari vule geli? 😂",
+
+            "Vulakkor mode activated. Try again. 🐱😂",
+
+            "Wrong secret. Chor 103 disappointed. 😭",
+
+            "Areee... eta to tor jonnoi banano! 👀",
+
+            "Hint: 15 August... or Chor 63 😉"
+
+        ];
+
+        error.innerText =
+            messages[
+                Math.floor(Math.random()*messages.length)
+            ];
+
+    }
+
+}
+
+
+/* =========================================================
+   ENTER KEY
+========================================================= */
+
+document
+    .getElementById("secretInput")
+    .addEventListener("keydown",(e)=>{
+
+        if(e.key==="Enter"){
+            unlock();
+        }
+
+    });
+
+
+/* =========================================================
+   PARTICLES
+========================================================= */
+
+const particleContainer =
+    document.getElementById("particles");
+
+for(let i=0;i<80;i++){
+
+    const p =
+        document.createElement("div");
+
+    p.className="particle";
+
+    p.style.left =
+        Math.random()*100+"%";
+
+    p.style.animationDuration =
+        (8+Math.random()*15)+"s";
+
+    p.style.animationDelay =
+        (-Math.random()*20)+"s";
+
+    const size =
+        1+Math.random()*3;
+
+    p.style.width=size+"px";
+    p.style.height=size+"px";
+
+    particleContainer.appendChild(p);
+
+}
+
+
+/* =========================================================
+   HEART GENERATOR
+========================================================= */
+
+const heartContainer =
+    document.getElementById("hearts");
+
+function createHeart(){
+
+    const heart =
+        document.createElement("div");
+
+    heart.className="heart";
+
+    heart.innerHTML =
+        Math.random() > .35 ? "♡" : "♥";
+
+    heart.style.left =
+        Math.random()*100+"%";
+
+    heart.style.fontSize =
+        (12+Math.random()*22)+"px";
+
+    heart.style.animationDuration =
+        (7+Math.random()*8)+"s";
+
+    heart.style.opacity =
+        (.25+Math.random()*.4);
+
+    heartContainer.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },16000);
+
+}
+
+function startHearts(){
+
+    setInterval(createHeart,900);
+
+    for(let i=0;i<12;i++){
+
+        setTimeout(
+            createHeart,
+            i*300
+        );
+
+    }
+
+}
+
+
+/* =========================================================
+   CURSOR GLOW
+========================================================= */
+
+const cursor =
+    document.getElementById("cursorGlow");
+
+document.addEventListener("mousemove",(e)=>{
+
+    cursor.style.left =
+        e.clientX+"px";
+
+    cursor.style.top =
+        e.clientY+"px";
+
+});
+
+
+/* =========================================================
+   NICKNAME MODAL
+========================================================= */
+
+function openNickname(name,emoji,text){
+
+    document
+        .getElementById("modalEmoji")
+        .innerText=emoji;
+
+    document
+        .getElementById("modalTitle")
+        .innerText=name;
+
+    document
+        .getElementById("modalText")
+        .innerText=text;
+
+    document
+        .getElementById("modal")
+        .classList.add("show");
+
+}
+
+function closeModal(){
+
+    document
+        .getElementById("modal")
+        .classList.remove("show");
+
+}
+
+document
+    .getElementById("modal")
+    .addEventListener("click",(e)=>{
+
+        if(e.target.id==="modal"){
+            closeModal();
+        }
+
+    });
+
+
+/* =========================================================
+   FINAL SURPRISE
+========================================================= */
+
+function openFinal(){
+
+    const final =
+        document.getElementById("finalReveal");
+
+    final.classList.add("show");
+
+    setTimeout(()=>{
+
+        final.classList.add("animate");
+
+        createFinalHearts();
+
+    },500);
+
+}
+
+
+/* =========================================================
+   FINAL HEARTS
+========================================================= */
+
+function createFinalHearts(){
+
+    const final =
+        document.getElementById("finalReveal");
+
+    for(let i=0;i<28;i++){
+
+        const h =
+            document.createElement("div");
+
+        h.className="final-heart";
+
+        h.innerHTML =
+            Math.random()>.25 ? "♡" : "♥";
+
+        h.style.left =
+            Math.random()*100+"%";
+
+        h.style.fontSize =
+            (12+Math.random()*25)+"px";
+
+        h.style.animationDelay =
+            Math.random()*6+"s";
+
+        h.style.animationDuration =
+            (7+Math.random()*8)+"s";
+
+        final.appendChild(h);
+
+    }
+
+}
+
+
+/* =========================================================
+   ESCAPE TO CLOSE MODAL
+========================================================= */
+
+document.addEventListener("keydown",(e)=>{
+
+    if(e.key==="Escape"){
+        closeModal();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
